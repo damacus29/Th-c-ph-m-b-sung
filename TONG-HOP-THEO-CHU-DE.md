@@ -1,7 +1,7 @@
 # Tổng hợp theo chủ đề – Bác sĩ Trần Văn Phúc
 
 > Tóm tắt lời bác sĩ nói trên kênh, kèm link đến đúng mốc thời gian. Không phải lời khuyên y khoa.
-> Cập nhật lần cuối: 03/12/2026 · Đã đọc: Số 142 (trọn video). Mốc từ 1:17 trở đi chính xác ±5 phút.
+> Cập nhật lần cuối: 04/12/2026 · Đã đọc: Số 142, Số 141 (trọn video). Mốc thời gian chính xác ±2–5 phút.
 > ⚠️ = chỗ bác sĩ nói khác hoặc mạnh hơn khuyến cáo/bằng chứng phổ biến.
 
 ## 1. Chất xơ (Số 142)
@@ -28,6 +28,10 @@
 - Bác sĩ chia 3 nhóm hãng: cao cấp – bình dân (thương mại) – nguyên liệu thô; gợi ý dùng AI để phân loại (số 122). ⚠️ Bác sĩ coi ký hiệu ®/™ là dấu hiệu hãng cao cấp, nhưng đó chỉ là nhãn hiệu; dấu kiểm định độc lập (USP, NSF, IFOS…) đáng tin hơn. [▶ 2:13](https://www.youtube.com/watch?v=CiFISNQaaBI&t=7980s)
 - Câu nói của bác sĩ: "không mua được vi chất" thực chất là "chưa đủ tiền và chưa đủ kiến thức". [▶ 2:00](https://www.youtube.com/watch?v=CiFISNQaaBI&t=7200s)
 - Đừng bổ sung dồn dập, nhiều dạng cùng lúc; tăng liều từ từ (ví dụ ca Parkinson: D3 tăng vội lên 10.000 IU, B12 vượt cao, magie trộn nhiều dạng ~550 mg). [▶ 4:30](https://www.youtube.com/watch?v=CiFISNQaaBI&t=16200s)
+- Đọc nhãn: **số lớn = hợp chất, số nhỏ = nguyên tố**; chỉ có một số thì thường là nguyên tố. **Luôn xem khẩu phần (serving size) gồm mấy viên.** Nhà sản xuất ghi càng chính xác càng đáng tin. [▶ Số 141 3:16](https://www.youtube.com/watch?v=vHRAykrRjhk&t=11760s)
+- Bảo quản: kẻ thù là **ánh sáng, độ ẩm, không khí**. Dễ hỏng nhất: B1, nhóm B, vitamin C, D3/E/K, dầu cá. Không mua lọ trong suốt; dạng lỏng/dầu để tủ lạnh 2–8 °C; **viên nén không để tủ lạnh**, để nơi khô mát; mua lọ nhỏ, đậy nắp ngay. [▶ Số 141 7:06](https://www.youtube.com/watch?v=vHRAykrRjhk&t=25560s)
+- Bác sĩ khuyên bộ "**18 sản phẩm trong 7 nhóm**": magie (4 loại), canxi (2), D3 (+K2), multi + nhóm B, vitamin C, kẽm, omega-3. Có điều kiện thêm: inositol, silic + bo, E, K2, A, CoQ10, creatin, NMN, NAC. [▶ Số 141 7:11](https://www.youtube.com/watch?v=vHRAykrRjhk&t=25860s)
+- Cảnh báo **clip giả bằng AI** mạo giọng, hình bác sĩ để bán hàng; bác sĩ không bán, không kê đơn, không quảng cáo sản phẩm nào. [▶ Số 141 0:12](https://www.youtube.com/watch?v=vHRAykrRjhk&t=720s)
 
 ## 3. Tê bì tay chân
 - Tê tay chân phụ thuộc nhiều yếu tố: canxi, magie, vitamin D, đặc biệt **vitamin nhóm B**. Với B12, bác sĩ nói cần cả **methylcobalamin** (tác dụng ở tế bào chất) và **adenosylcobalamin** (tác dụng ở ty thể). [▶ 1:14:36](https://www.youtube.com/watch?v=CiFISNQaaBI&t=4476s)
@@ -37,11 +41,15 @@
 - 5 con số trên nhãn, theo thứ tự quan trọng: DHA → EPA → tổng omega-3 → tổng dầu cá → tổng chất béo. [▶ 2:08](https://www.youtube.com/watch?v=CiFISNQaaBI&t=7680s)
 - Độ tinh khiết: công thức phổ biến (EPA+DHA) ÷ Total Fat; công thức chính xác (EPA+DHA) ÷ Total Fish Oil (Total Fat bị làm tròn). Sai thường gặp: chia cho tổng omega-3. [▶ 2:23](https://www.youtube.com/watch?v=CiFISNQaaBI&t=8580s)
 - Hỏi về omega-3 phải ghi rõ số mg EPA và DHA. [▶ 2:05](https://www.youtube.com/watch?v=CiFISNQaaBI&t=7500s)
+- Tiêu chí chọn (số 141): hãng cao cấp; **logo kiểm định** của tổ chức độc lập (bác sĩ nói cơ quan chính phủ Mỹ hoặc bên thứ ba ở Mỹ) ⚠️ FDA không cấp logo cho thực phẩm bổ sung — tìm USP, NSF, IFOS; độ tinh khiết **(EPA+DHA) ÷ Total Fat ≥ 0,7**; ưu tiên dạng **rTG** > TG > EE. [▶ Số 141 7:00](https://www.youtube.com/watch?v=vHRAykrRjhk&t=25200s)
+- Liều số 141: EPA + DHA **600–1.000 mg/ngày (tốt nhất gần 1.000)** cho người ≥ 25 tuổi; người tim mạch, mỡ máu, gan nhiễm mỡ ưu tiên EPA > DHA. [▶ Số 141 7:06](https://www.youtube.com/watch?v=vHRAykrRjhk&t=25560s)
 
 ## 5. Xét nghiệm định kỳ (Số 142)
 - Bộ cơ bản: công thức máu, gan, thận, mỡ máu + acid uric, glucose + HbA1c, tổng phân tích nước tiểu; PSA cho nam > 40. [▶ 1:32](https://www.youtube.com/watch?v=CiFISNQaaBI&t=5520s)
 - Vi chất: B9, B12, vitamin D; canxi, magie, kẽm, đồng, phốt pho; sắt đủ **4 chỉ số** (ferritin, transferrin, TIBC, sắt huyết thanh). [▶ 1:34](https://www.youtube.com/watch?v=CiFISNQaaBI&t=5640s)
 - Hình ảnh: siêu âm tuyến giáp, ổ bụng, mạch cảnh; X-quang tim phổi; điện tim. Sàng lọc ung thư phải theo phác đồ riêng, không xét nghiệm chỉ điểm tràn lan. [▶ 1:35](https://www.youtube.com/watch?v=CiFISNQaaBI&t=5700s)
+- Ví von sắt như giao thông dịp lễ: ferritin = dân số (kho), sắt huyết thanh = hành khách, transferrin = số xe, **TIBC = số ghế**. Xét nghiệm để phòng bệnh cần đủ 4 chỉ số. [▶ Số 141 2:44](https://www.youtube.com/watch?v=vHRAykrRjhk&t=9840s)
+- Đi xét nghiệm chỉ cần ghi "công thức máu", "chức năng gan", "chức năng thận" — nhân viên y tế phải biết gồm những chỉ số nào. [▶ Số 141 2:46](https://www.youtube.com/watch?v=vHRAykrRjhk&t=9960s)
 
 ## 6. Lối sống: giới hạn mỗi ngày (Số 142)
 - Đường < 25–50 g; dầu mỡ 25–30 g (1 thìa cà phê ≈ 5 g), cần cả dầu lẫn mỡ, cá thể hoá; muối < 5 g; nước nữ ≈ 1,7 L, không thay bằng nước ngọt. [▶ 1:38](https://www.youtube.com/watch?v=CiFISNQaaBI&t=5880s)
@@ -56,7 +64,51 @@
 - Triệu chứng không vận động hay bị bỏ qua: giảm khứu/vị giác, trầm cảm, rối loạn ngủ, ác mộng, **táo bón**. [▶ 4:00](https://www.youtube.com/watch?v=CiFISNQaaBI&t=14400s)
 - Nguyên nhân: gen (chỉ là nguy cơ), môi trường (thuốc trừ sâu, hoá chất, căng thẳng), thiếu vi chất. [▶ 4:05](https://www.youtube.com/watch?v=CiFISNQaaBI&t=14700s)
 - Bác sĩ nói hầu hết bệnh nhân có táo bón/rò rỉ ruột 10–20 năm trước; nhà có người bệnh thì phải giữ ruột khoẻ, ăn đủ xơ. ⚠️ Táo bón là dấu hiệu tiền triệu đã được ghi nhận, nhưng giả thuyết "bệnh lan từ ruột lên não" vẫn đang nghiên cứu. [▶ 4:20](https://www.youtube.com/watch?v=CiFISNQaaBI&t=15600s)
+- **Levodopa và B6** (số 141): B6 chuyển levodopa thành dopamine ở ngoài não → giảm tác dụng. Bác sĩ cho rằng cấm hẳn B6 là cực đoan; ông khuyên uống levodopa trước, **1–2 giờ sau** mới uống magie-B6, ưu tiên dạng **P5P**. ⚠️ Hầu hết thuốc hiện nay có carbidopa/benserazide làm giảm tương tác này; mọi thay đổi phải hỏi bác sĩ thần kinh. [▶ Số 141 3:31](https://www.youtube.com/watch?v=vHRAykrRjhk&t=12660s)
 
 ## 9. Táo bón và lá phan tả diệp (Số 142)
 - Phan tả diệp (senna) có nguồn gốc châu Phi, Nam Á, không phải Đông y gốc; cơ chế kéo nước và điện giải vào lòng ruột, kích thích nhu động; hãm 2–6 g, tác dụng sau ~6 giờ. [▶ 4:53](https://www.youtube.com/watch?v=CiFISNQaaBI&t=17580s)
 - **Chỉ dùng ngắn ngày.** Dùng lâu: mất nước/điện giải, đau quặn, nhờn thuốc, đại tràng đen, polyp. ⚠️ Đại tràng đen thường lành tính và hồi phục; liên quan ung thư chưa chắc chắn. [▶ 5:02](https://www.youtube.com/watch?v=CiFISNQaaBI&t=18120s)
+
+## 10. Magie (Số 141)
+- Magie quan trọng số 1: ATP chỉ dùng được khi gắn Mg (Mg-ATP), tham gia hầu hết phản ứng. [▶ Số 141 5:14](https://www.youtube.com/watch?v=vHRAykrRjhk&t=18840s)
+- Liều người lớn > 30 tuổi khoẻ mạnh, không suy gan thận: **~400 mg magie nguyên tố/ngày — 200 mg trước khi ngủ, 200 mg chia rải trong ngày**. Người < 30 tuổi, suy thận, suy gan: bắt đầu ~nửa liều và theo dõi xét nghiệm; trẻ em theo khuyến cáo theo tuổi. ⚠️ Giới hạn trên (UL) của Mỹ cho magie từ thực phẩm bổ sung là 350 mg/ngày; người bệnh thận phải hỏi bác sĩ. [▶ Số 141 5:54](https://www.youtube.com/watch?v=vHRAykrRjhk&t=21240s)
+- Ví dụ tính: Mg lactat dihydrat 470 mg ≈ **48 mg nguyên tố** → muốn 400 mg phải ~8 viên; Mg L-threonate 2.000 mg/khẩu phần 3 viên chứa 144 mg Mg → 48 mg/viên. [▶ Số 141 3:06](https://www.youtube.com/watch?v=vHRAykrRjhk&t=11160s)
+- Bốn loại nên có, dùng theo mục đích: (1) **lactat** — rẻ, hợp cơ xương, cơ tim (chuột rút, đau cơ); (2) **hữu cơ đắt tiền, ưu tiên L-threonate** — mất ngủ, căng thẳng, học tập (glycinate cũng hợp ban đêm); (3) **citrat** — làm sạch ruột, trào ngược, táo bón, mỗi đợt ≤ 6 tuần, khi dùng thì không uống kèm (1), (2); (4) **oxit** — chỉ để thông/tẩy ruột, thêm 150–250 mg nguyên tố buổi tối, ≤ 2 tuần, không dùng để bổ sung magie. [▶ Số 141 5:52](https://www.youtube.com/watch?v=vHRAykrRjhk&t=21120s)
+- Có thể phối hợp: **ngày lactat, tối threonate/glycinate**. [▶ Số 141 3:02](https://www.youtube.com/watch?v=vHRAykrRjhk&t=10920s)
+- Magie hay kèm **B6** vì B6 giúp dẫn Mg vào tế bào và giữ Mg lại; đã bổ sung đủ nhóm B thì dùng magie đơn. [▶ Số 141 3:26](https://www.youtube.com/watch?v=vHRAykrRjhk&t=12360s)
+- Magie hữu cơ gây phân sống, phân xanh ở người ruột yếu → tạm dùng citrat, phối hợp liều thấp magie hữu cơ rồi tăng dần. [▶ Số 141 3:39](https://www.youtube.com/watch?v=vHRAykrRjhk&t=13140s)
+- Tránh sản phẩm canxi/magie có lẫn **magie oxit** (không kiểm soát được liều). [▶ Số 141 6:12](https://www.youtube.com/watch?v=vHRAykrRjhk&t=22320s)
+- ⚠️ Bác sĩ nói tỷ lệ đồng vị magie khác nhau theo nguồn khai thác nên chất lượng khác nhau — khẳng định này không có cơ sở phổ biến. Ông cũng nói citrat (Mg, Ca) dùng lâu gây tích nhôm, giảm trí nhớ — vấn đề nhôm chủ yếu ở người suy thận hoặc dùng kèm thuốc chứa nhôm. [▶ Số 141 3:08](https://www.youtube.com/watch?v=vHRAykrRjhk&t=11280s)
+
+## 11. Canxi (Số 141)
+- Liều người lớn > 30 tuổi: **650–1.000 mg nguyên tố/ngày**; uống **một nửa lúc ~21 giờ**, nửa còn lại buổi sáng (tốt hơn chia 9 giờ và 15 giờ). [▶ Số 141 6:15](https://www.youtube.com/watch?v=vHRAykrRjhk&t=22500s)
+- Hai loại luân phiên: canxi **hữu cơ hoặc carbonat vô định hình** (thường xuyên) và **canxi citrat** (làm sạch ruột, mỗi đợt ≤ 3 tháng, không uống chung loại kia). [▶ Số 141 6:17](https://www.youtube.com/watch?v=vHRAykrRjhk&t=22620s)
+- **Canxi carbonat thường** trung hoà acid dạ dày → người ít acid dễ cồn cào, trào ngược, táo bón. ⚠️ Carbonat nên uống cùng bữa ăn; người dùng thuốc ức chế acid nên chọn citrat. [▶ Số 141 6:22](https://www.youtube.com/watch?v=vHRAykrRjhk&t=22920s)
+- Ví dụ đọc nhãn: canxi lithothamnion 1.200 mg / Ca 384 mg cho khẩu phần 2 viên → cần ~4 viên/ngày để đạt 750–1.000 mg. [▶ Số 141 3:22](https://www.youtube.com/watch?v=vHRAykrRjhk&t=12120s)
+
+## 12. Vitamin D3 (Số 141)
+- **Tam giác vàng: magie + canxi + D3** — ít tiền thì bắt đầu với 3 chất này. [▶ Số 141 6:24](https://www.youtube.com/watch?v=vHRAykrRjhk&t=23040s)
+- Mức theo bác sĩ (ng/mL; nmol/L chia 2,5): < 30 thiếu nặng, 30–40 thiếu, 40–50 gần đủ, **50–70 lý tưởng**, > 90 ngưng. ⚠️ Nhiều hướng dẫn coi ≥ 30 ng/mL là đủ. [▶ Số 141 6:30](https://www.youtube.com/watch?v=vHRAykrRjhk&t=23400s)
+- **Khuyên uống liều nhỏ hằng ngày** hơn là ống liều cao một lần: nhu cầu phần lớn người lớn **2.000–3.000 IU/ngày** (tính cả D3 trong canxi, multi); xét nghiệm lại sau ~20–70 ngày tuỳ mức thiếu rồi dò liều để giữ gần 70. ⚠️ Liều bolus rất cao chỉ nên dùng theo chỉ định bác sĩ. [▶ Số 141 6:38](https://www.youtube.com/watch?v=vHRAykrRjhk&t=23880s)
+- Chọn **viên nén** (bền) hơn viên dầu (dễ hỏng) trừ khi chắc chắn nguồn bảo quản tốt; loại thường uống **sau bữa ăn có dầu mỡ**; nên dùng D3 + **K2**. Không mua D3 bày dưới ánh sáng. [▶ Số 141 6:27](https://www.youtube.com/watch?v=vHRAykrRjhk&t=23220s)
+- Mẹo: cả nhà uống chung một lọ — nếu không ai tăng được D thì lọ đó đã hỏng. [▶ Số 141 6:41](https://www.youtube.com/watch?v=vHRAykrRjhk&t=24060s)
+
+## 13. Vitamin tổng hợp, nhóm B, vitamin C, kẽm (Số 141)
+- Nếu chỉ được chọn **một** sản phẩm: chọn **nhóm B**. Thứ tự gợi ý: tam giác vàng → nhóm B → vitamin C → loại khác. [▶ Số 141 6:46](https://www.youtube.com/watch?v=vHRAykrRjhk&t=24360s)
+- Nhãn phải ghi **tên hoá học đầy đủ**. Dạng hoạt động: B1 = thiamin pyrophosphat hoặc **benfotiamin** (người mỡ máu); B2 = riboflavin-5-phosphat hoặc FAD; B3 = nicotinamid; B5 dạng nào cũng được; **B6 = P5P**; B9 = **5-MTHF**; **B12 = methylcobalamin + adenosylcobalamin**. [▶ Số 141 6:52](https://www.youtube.com/watch?v=vHRAykrRjhk&t=24720s)
+- Vitamin C: nhãn phải là **L-ascorbic acid**; tách riêng khỏi multi vì cần lượng lớn hơn. [▶ Số 141 6:56](https://www.youtube.com/watch?v=vHRAykrRjhk&t=24960s)
+- Kẽm: hữu cơ, nhóm 1; **không thiếu, không thừa** — tính nguyên tố và trừ phần kẽm có trong multi; kẽm đi cặp với đồng. [▶ Số 141 6:58](https://www.youtube.com/watch?v=vHRAykrRjhk&t=25080s)
+- ⚠️ B6 liều cao kéo dài có thể gây tổn thương thần kinh ngoại biên, dù tan trong nước.
+
+## 14. Tim mạch: ngoại tâm thu (Số 141)
+- Hệ dẫn truyền: nút xoang → nút nhĩ thất → bó His → mạng Purkinje; điện tim gồm sóng P, PR, QRS, ST, T. Mg²⁺ như "dầu bôi trơn" cho kênh K⁺ ở tế bào cơ tim. [▶ Số 141 2:02](https://www.youtube.com/watch?v=vHRAykrRjhk&t=7320s)
+- Ngoại tâm thu: một ổ tế bào tự phát nhịp; thất nặng hơn nhĩ, đa ổ nặng hơn đơn ổ. Holter 24 giờ: **1–5% lành tính, 10–20% cần theo dõi, > 20% nghiêm trọng** (có thể phải đốt điện). [▶ Số 141 2:33](https://www.youtube.com/watch?v=vHRAykrRjhk&t=9180s)
+- Theo bác sĩ hay gặp do **thiếu magie, kali**, gốc tự do; yếu tố kích hoạt: căng thẳng, **thức khuya, điện thoại, game, đồ ngọt** — gặp cả ở trẻ 7–12 tuổi. [▶ Số 141 2:26](https://www.youtube.com/watch?v=vHRAykrRjhk&t=8760s)
+
+## 15. Mỡ máu, gan nhiễm mỡ, ăn chay (Số 141)
+- Người ăn chay trường vẫn có thể thừa cân, mỡ máu cao do **nhiều tinh bột ("đường ẩn")**, **căng thẳng kéo dài** (cortisol) và thiếu vi chất. [▶ Số 141 5:04](https://www.youtube.com/watch?v=vHRAykrRjhk&t=18240s)
+- Kiêng mỡ hoàn toàn không giúp hạ mỡ máu; gan biến đường thừa thành mỡ. Bác sĩ cảnh báo **tuỵ nhiễm mỡ** hay bị bỏ sót. [▶ Số 141 5:28](https://www.youtube.com/watch?v=vHRAykrRjhk&t=19680s)
+
+## 16. An toàn thực phẩm: ăn tôm (Số 141)
+- Tôm nhỏ ăn cả con được nếu nguồn nước sạch; **tôm to nên rút chỉ đen** (ruột); gạch tôm là gan tuỵ, có thể chứa độc chất, cẩn thận thì bỏ. [▶ Số 141 4:56](https://www.youtube.com/watch?v=vHRAykrRjhk&t=17760s)
