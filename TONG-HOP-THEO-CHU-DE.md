@@ -112,3 +112,22 @@
 
 ## 16. An toàn thực phẩm: ăn tôm (Số 141)
 - Tôm nhỏ ăn cả con được nếu nguồn nước sạch; **tôm to nên rút chỉ đen** (ruột); gạch tôm là gan tuỵ, có thể chứa độc chất, cẩn thận thì bỏ. [▶ Số 141 4:56](https://www.youtube.com/watch?v=vHRAykrRjhk&t=17760s)
+
+## 17. Stress oxy hoá và hệ chống oxy hoá (Số 143)
+- Hai "kẻ giết người thầm lặng": stress oxy hoá và viêm mạn tính cấp độ thấp ([0:00](https://www.youtube.com/watch?v=ClXpMiTfnoQ&t=0s)).
+- Gốc tự do nội sinh chủ yếu từ ty thể (phức hợp I, III); ngoại sinh từ ô nhiễm, UV, hoá chất; nặng thêm khi thiếu vi chất và căng thẳng ([4:50](https://www.youtube.com/watch?v=ClXpMiTfnoQ&t=17400s)).
+- Chuỗi cứu nhau: vitamin E → C → glutathione → NADPH; 4 cấp phòng thủ: khoá sắt/đồng, bắt trực tiếp (E, C, CoQ10), dọn dẹp (SOD, CAT, GPx), sửa ADN (PARP dùng NAD+) ([5:48](https://www.youtube.com/watch?v=ClXpMiTfnoQ&t=20880s)).
+- Glutathione (NAC), CoQ10, creatine, NAD+ giảm mạnh sau 20 tuổi; bác sĩ ước ~50% ở 40 tuổi ([5:06](https://www.youtube.com/watch?v=ClXpMiTfnoQ&t=18360s)).
+- Các con đường Nrf2, NF-κB, MAPK, PI3K/Akt ([6:03](https://www.youtube.com/watch?v=ClXpMiTfnoQ&t=21780s)).
+
+## 18. Viêm mạn tính cấp độ thấp (Số 143)
+- 3 nguồn: gốc tự do; omega-3/omega-6 lệch (lý tưởng 1:1–1:4, hiện ~1:20); rò rỉ ruột → LPS ([6:45](https://www.youtube.com/watch?v=ClXpMiTfnoQ&t=24300s)).
+- Giảm dầu thực vật, bổ sung omega-3 tinh khiết; chất xơ 25–30 g/ngày; giảm lectin (nồi áp suất); giảm căng thẳng ([6:56](https://www.youtube.com/watch?v=ClXpMiTfnoQ&t=24960s)).
+
+## 19. Tiểu đêm (Số 143)
+- Nước tiểu đêm bình thường 200–250 ml, ~20–25% cả ngày; nên đo tự theo dõi; uống 100–200 ml nước 1–2 giờ trước ngủ (bác sĩ khuyên) ([3:06](https://www.youtube.com/watch?v=ClXpMiTfnoQ&t=11160s)).
+
+## 20. Ca lâm sàng: sống quá kỷ luật vẫn nhiều bệnh (Số 143)
+- Căng thẳng ngầm do cầu toàn; khám tổng quát 1 lần/năm là đủ; công thức 60% gia đình – 10% xã hội – 30% cho bản thân ([4:40](https://www.youtube.com/watch?v=ClXpMiTfnoQ&t=16800s), [5:25](https://www.youtube.com/watch?v=ClXpMiTfnoQ&t=19500s)).
+- Nhịp chậm 41–46 khi ngủ ở người tập luyện là "tim vận động viên"; thêm silic, bo cho gân ([4:12](https://www.youtube.com/watch?v=ClXpMiTfnoQ&t=15120s)).
+- Mất ngủ: mỗi loại magie chỉ hiệu quả ~20 ngày; nên bổ sung nhóm B thể hoạt động ([3:18](https://www.youtube.com/watch?v=ClXpMiTfnoQ&t=11880s)).
