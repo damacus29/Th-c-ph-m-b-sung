@@ -131,3 +131,20 @@
 - Căng thẳng ngầm do cầu toàn; khám tổng quát 1 lần/năm là đủ; công thức 60% gia đình – 10% xã hội – 30% cho bản thân ([4:40](https://www.youtube.com/watch?v=ClXpMiTfnoQ&t=16800s), [5:25](https://www.youtube.com/watch?v=ClXpMiTfnoQ&t=19500s)).
 - Nhịp chậm 41–46 khi ngủ ở người tập luyện là "tim vận động viên"; thêm silic, bo cho gân ([4:12](https://www.youtube.com/watch?v=ClXpMiTfnoQ&t=15120s)).
 - Mất ngủ: mỗi loại magie chỉ hiệu quả ~20 ngày; nên bổ sung nhóm B thể hoạt động ([3:18](https://www.youtube.com/watch?v=ClXpMiTfnoQ&t=11880s)).
+
+## 21. Canxi: dạng nào, uống thế nào (Số 2, 43, 45, 59, 88)
+- Người Việt ăn ~343 mg canxi/ngày, nhu cầu 800–1.200 mg (người lớn). Nước hầm xương gần như không có canxi. Vỏ trứng tự xay: không nên.
+- 3 dạng carbonat: thường/đá vôi (uống sau ăn, hợp người thừa acid, **không ưu tiên cho trẻ em, thai phụ, người già**), ACC (Aquamin), nano. Hữu cơ: citrat (hợp người sỏi thận; luân phiên vì lo tích nhôm), lactat (cần vitamin D), gluconat (ngọt, hợp trẻ), chelat (đắt). Hydroxyapatite: giàu phospho, tránh ở người bệnh thận.
+- Nhãn phải ghi mg canxi nguyên tố. ≤300–500 mg/lần. Liều quan trọng nhất 21h; 9h sáng; 15h nếu còn.
+- Chi tiết: [ghi-chu/canxi-chieu-cao-cac-so.md](ghi-chu/canxi-chieu-cao-cac-so.md)
+
+## 22. Magie: cặp đôi với canxi (Số 43, 45, 59, 88)
+- Tỷ lệ canxi:magie 2:1; người lớn ~400 mg magie nguyên tố. Đọc nhãn: magnesium lactate 470 mg ≈ 47 mg magie.
+- Chuột rút, mất ngủ, máy mắt: bác sĩ cho là thiếu magie. Chia nhỏ, 200 mg trước ngủ; mất ngủ khó: thêm glycinate hoặc L-threonate + oxit/citrat.
+- Uống tách canxi ~2 giờ. Không khuyến cáo magie viên cho trẻ <6 tuổi.
+- B6 trong magie-B6: bác sĩ cho 40 mg/ngày là an toàn; ⚠️ châu Âu giới hạn 12 mg, Úc ghi nhận bệnh thần kinh ở liều 10–50 mg dùng lâu.
+
+## 23. Hormone tăng trưởng HGH và chiều cao (Số 104)
+- HGH tiết mạnh nhất khi ngủ sâu đầu đêm; kích thích bởi đói, vận động gắng sức; bị ức chế bởi insulin cao, căng thẳng.
+- Trẻ thiếu HGH: lùn, rơi khỏi đường tăng trưởng, mặt búp bê. Đi khám khi < −2SD hoặc tăng <5 cm/năm.
+- Không tự tiêm HGH. Đường tự nhiên: ngủ sớm, tối hẳn; vận động mạnh; đủ đạm, ít đồ ngọt; đủ vi chất.
