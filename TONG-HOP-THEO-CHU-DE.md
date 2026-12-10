@@ -148,3 +148,10 @@
 - HGH tiết mạnh nhất khi ngủ sâu đầu đêm; kích thích bởi đói, vận động gắng sức; bị ức chế bởi insulin cao, căng thẳng.
 - Trẻ thiếu HGH: lùn, rơi khỏi đường tăng trưởng, mặt búp bê. Đi khám khi < −2SD hoặc tăng <5 cm/năm.
 - Không tự tiêm HGH. Đường tự nhiên: ngủ sớm, tối hẳn; vận động mạnh; đủ đạm, ít đồ ngọt; đủ vi chất.
+
+## 24. NAC – tiền chất glutathione (Số 140)
+- Uống glutathione hấp thu rất kém (bác sĩ nêu ~1%, ngậm dưới lưỡi ~9%); uống L-cystein đơn thuần dễ tạo cystine → gánh gan thận, sỏi cystine. NAC = cystein "đội mũ" acetyl nên hấp thu tốt, nhả dần để tổng hợp glutathione. [▶ 5:28](https://www.youtube.com/watch?v=NLwPTAnvQpY&t=19680s)
+- Tự chống gốc tự do rất yếu; vai trò chính là tổng hợp glutathione. 7 tác dụng khác: long đờm, viêm giáp tự miễn, giải độc gan (paracetamol, kim loại nặng), buồng trứng đa nang, lạc nội mạc tử cung, thần kinh, mạch máu. **Không làm trắng da.** [▶ 5:46](https://www.youtube.com/watch?v=NLwPTAnvQpY&t=20760s)
+- Chọn mua: nhóm 1, nhãn ghi đủ "N-Acetyl-**L**-Cysteine", có kiểm định độc lập, lọ tối màu, bảo quản tránh sáng ẩm. [▶ 6:02](https://www.youtube.com/watch?v=NLwPTAnvQpY&t=21720s)
+- Hiệp đồng bắt buộc: selen, B6–B9–B12 (tránh tích homocystein), vitamin C, molypden. [▶ 6:08](https://www.youtube.com/watch?v=NLwPTAnvQpY&t=22080s)
+- ⚠️ Bác sĩ không nêu liều mg/ngày và chống chỉ định trong số này.
