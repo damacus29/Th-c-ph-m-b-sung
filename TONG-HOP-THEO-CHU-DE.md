@@ -155,3 +155,11 @@
 - Chọn mua: nhóm 1, nhãn ghi đủ "N-Acetyl-**L**-Cysteine", có kiểm định độc lập, lọ tối màu, bảo quản tránh sáng ẩm. [▶ 6:02](https://www.youtube.com/watch?v=NLwPTAnvQpY&t=21720s)
 - Hiệp đồng bắt buộc: selen, B6–B9–B12 (tránh tích homocystein), vitamin C, molypden. [▶ 6:08](https://www.youtube.com/watch?v=NLwPTAnvQpY&t=22080s)
 - ⚠️ Bác sĩ không nêu liều mg/ngày và chống chỉ định trong số này.
+
+
+## Trào ngược dạ dày và acid
+> Theo bác sĩ trên kênh. ⚠️ Đây là quan điểm thiểu số, khác khuyến cáo tiêu hoá hiện hành.
+- Bác sĩ cho rằng trào ngược và đa số bệnh tiêu hoá do **thiếu acid (HCl)**, không phải thừa; thừa acid "rất hiếm" (hội chứng Zollinger-Ellison). [▶ 2:24:06](https://www.youtube.com/watch?v=LPvAfKf3ZLE&t=8646s)
+- Tự thử bằng 1 g baking soda + 200 ml nước lúc đói: ợ trong ≤3 phút là thừa acid nặng, 3–5 phút thừa vừa, >5 phút là thiếu acid. ⚠️ Cách thử này chưa được kiểm chứng. [▶ 2:27:09](https://www.youtube.com/watch?v=LPvAfKf3ZLE&t=8829s)
+- Người thừa acid hợp canxi carbonat, MgCO3; người thiếu acid dùng carbonat thì lúc đầu đỡ, lâu dài nặng hơn. [▶ 2:30:14](https://www.youtube.com/watch?v=LPvAfKf3ZLE&t=9014s)
+- Nguyên nhân thiếu acid theo bác sĩ: thiếu canxi, magie, vitamin D; ăn uống thất thường; căng thẳng; lạm dụng thuốc; HP. [▶ 2:36:21](https://www.youtube.com/watch?v=LPvAfKf3ZLE&t=9381s)
